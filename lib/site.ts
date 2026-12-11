@@ -1,6 +1,6 @@
 import type { Locale } from "@/lib/i18n";
 
-export const SITE_URL = "https://sim186.github.io/capa-atlas";
+export const SITE_URL = "https://seamoce.github.io/capa-atlas";
 export const SITE_NAME = "The Capa Atlas";
 
 /** Per-language copy for <head>, the crawler view and social cards. */

@@ -8,12 +8,12 @@
 Ogni keyword sottolineata su Genius è un rimando, una citazione, un personaggio:
 qui diventano una rete navigabile che attraversa tutti gli album.
 
-[**→ Apri l'atlas**](https://sim186.github.io/capa-atlas/)
+[**→ Apri l'atlas**](https://seamoce.github.io/capa-atlas/)
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-000?logo=nextdotjs)
 ![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=fff)
-![Deploy](https://github.com/sim186/capa-atlas/actions/workflows/deploy.yml/badge.svg)
+![Deploy](https://github.com/seamoce/capa-atlas/actions/workflows/deploy.yml/badge.svg)
 
 </div>
 
@@ -136,7 +136,7 @@ GH_PAGES=true npm run build   # genera out/
 - Dati: annotazioni pubbliche di [Genius](https://genius.com/artists/Caparezza)
 - Foto di sfondo: Giuseppe Milo e paPisc, da Wikimedia Commons (CC BY / CC BY-SA, dettagli nell'app)
 - Copertine: Cover Art Archive / MusicBrainz
-- Autore: [sim186](https://github.com/sim186)
+- Autore: [seamoce](https://github.com/seamoce)
 
 I testi e le annotazioni appartengono ai rispettivi autori: l'atlas ne mostra
 brevi estratti e rimanda a Genius per il resto. Per richieste di rimozione usa

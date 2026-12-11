@@ -224,12 +224,12 @@ export default function AboutPanel({
             <li>
               {t.creditAuthor} ·{" "}
               <a
-                href="https://github.com/sim186"
+                href="https://github.com/seamoce"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline underline-offset-2 hover:opacity-70"
               >
-                sim186
+                seamoce
               </a>
               {email && (
                 <>
@@ -256,7 +256,7 @@ export default function AboutPanel({
             <li>
               {t.creditCode} ·{" "}
               <a
-                href="https://github.com/sim186/capa-atlas"
+                href="https://github.com/seamoce/capa-atlas"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline underline-offset-2 hover:opacity-70"
