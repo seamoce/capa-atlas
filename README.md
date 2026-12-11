@@ -8,7 +8,7 @@
 Ogni keyword sottolineata su Genius è un rimando, una citazione, un personaggio:
 qui diventano una rete navigabile che attraversa tutti gli album.
 
-[**→ Apri l'atlas**](https://seamoce.github.io/capa-atlas/)
+[**→ Apri l'atlas**](https://capa.sim1.org/)
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-000?logo=nextdotjs)
 ![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=000)
@@ -118,12 +118,15 @@ Le copertine **non** sono scaricate né committate: si salva solo l'URL
 
 ## Deploy
 
-Ogni push su `main` esegue `.github/workflows/deploy.yml`: build statica con
-`GH_PAGES=true` (base path `/capa-atlas`) e pubblicazione su GitHub Pages.
+Ogni push su `main` esegue `.github/workflows/deploy.yml`: build statica e
+pubblicazione su GitHub Pages con dominio personalizzato `capa.sim1.org`, servita
+dalla radice (nessun base path).
 
 ```bash
-GH_PAGES=true npm run build   # genera out/
+npm run build   # genera out/
 ```
+
+`GH_PAGES=true` resta disponibile per pubblicare sotto `/<repo>/` senza dominio.
 
 ## Roadmap
 

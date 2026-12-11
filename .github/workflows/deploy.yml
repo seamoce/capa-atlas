@@ -26,8 +26,8 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          # Static export served from seamoce.github.io/capa-atlas/
-          GH_PAGES: "true"
+          # Served at the root of the custom domain capa.sim1.org, so no base path
+          # (GH_PAGES stays unset).
           # The PostHog project token is a public client-side key by design.
           NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN: phc_tquLs49cJzjF99KmN7vkh44EJj7DVrJqAE4LvPAocYKC
           NEXT_PUBLIC_POSTHOG_HOST: https://eu.i.posthog.com

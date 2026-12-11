@@ -23,7 +23,7 @@ export const viewport: Viewport = {
   themeColor: "#ececec",
 };
 
-/** Google Search Console ownership token (sim186.github.io/capa-atlas/). */
+/** Google Search Console ownership token (URL-prefix property for the old sim186.github.io/capa-atlas/ address). */
 const GOOGLE_SITE_VERIFICATION = "fDujDsahIdQekx3IEDicvanmcKytu3IboBvKCxmZqTo";
 
 /**
